@@ -258,9 +258,9 @@ export default function App() {
         {/* Footer */}
         <footer className="border-t border-slate-200 py-6 text-center text-sm text-slate-500 dark:border-slate-800 dark:text-slate-400">
           <p>
-            Built for the Week One Project •{" "}
+            Built for Axia Project One •{" "}
             <a className="underline" href="https://jsonplaceholder.typicode.com/users" target="_blank" rel="noreferrer">
-              JSONPlaceholder Users API
+              Adesewa Adedoyin
             </a>
           </p>
         </footer>
